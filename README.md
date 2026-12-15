@@ -59,7 +59,7 @@ cp .env.example .env   # then fill in the values
 npm run dev
 ```
 
-The API runs at `http://localhost:3000`. Check `GET /health`.
+The API runs at `http://localhost:4000`. Check `GET /health`.
 
 ## API endpoints
 
